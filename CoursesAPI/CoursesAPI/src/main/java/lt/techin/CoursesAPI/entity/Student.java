@@ -5,26 +5,27 @@ import jakarta.validation.constraints.NotBlank;
 import lombok.Getter;
 import lombok.Setter;
 
-@Entity
-@Table(name = "users")
 @Getter
 @Setter
-public class User {
+@Entity
+@Table(name = "students")
+public class Student {
+
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @NotBlank
+    @Column(nullable = false)
     private String name;
 
     @NotBlank
-    @Column(unique = true)
-    private String email;
+    @Column(nullable = false)
+    private String lastName;
 
-    @NotBlank
-    private String password;
+    @ManyToOne
+    @JoinColumn(name = "course_id", nullable = true)
+    private Course course;
 
-    @Enumerated(EnumType.STRING)
-    private Role role;
 }

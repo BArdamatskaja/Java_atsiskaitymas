@@ -1,7 +1,5 @@
 package lt.techin.CoursesAPI.entity;
 
-
-import com.fasterxml.jackson.annotation.JsonFormat;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
@@ -41,7 +39,4 @@ public class Course {
 @Column(columnDefinition = "DATE")
     private LocalDate endDate;
 
-//@ManyToOne
-//    @JoinColumn(name = "teacher_id", nullable = false)
-//    private User teacher;
 }

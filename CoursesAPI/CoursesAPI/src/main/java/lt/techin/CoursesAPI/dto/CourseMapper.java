@@ -19,8 +19,6 @@ public class CourseMapper {
         dto.setName(course.getName());
         dto.setDescription(course.getDescription());
         dto.setType(course.getType().name());
-//        dto.setTeacherId(course.getTeacher().getId());
-//        dto.setTeacherName(course.getTeacher().getName());
         dto.setStartDate(course.getStartDate());
         dto.setEndDate(course.getEndDate());
         return dto;
