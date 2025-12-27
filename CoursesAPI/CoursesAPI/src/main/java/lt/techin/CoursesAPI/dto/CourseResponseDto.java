@@ -15,7 +15,5 @@ public class CourseResponseDto {
     private String type;
     private LocalDate startDate;
     private LocalDate endDate;
-    private Long teacherId;
-    private String teacherName;
-
+    private Long studentId;
 }

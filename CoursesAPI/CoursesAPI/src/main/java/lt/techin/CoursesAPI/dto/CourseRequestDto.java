@@ -5,7 +5,6 @@ import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 import lt.techin.CoursesAPI.entity.CourseType;
-import lt.techin.CoursesAPI.entity.User;
 
 import java.time.LocalDate;
 
@@ -27,5 +26,5 @@ public class CourseRequestDto {
     @NotNull(message = "End date is required")
     private LocalDate endDate;
 
-    private Long teacherId;
+    private Long studentId;
 }
